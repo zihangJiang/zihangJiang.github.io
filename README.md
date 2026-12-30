@@ -18,7 +18,7 @@ Add papers in descending year order. Keep the same `id` when a preprint is publi
 
 To feature a paper on the homepage, put its ID and a short summary under `featured` in `_pages/about.md`. Add a 360 × 212 SVG to `images/` with the same ID. The title and links come from the research list.
 
-Add the newest update first under `news` in `_data/career.yml`. Use a quoted `YYYY-MM` value for `month` and a single Markdown paragraph for `text`. Conference entries use the month of the meeting.
+Add the newest update first under `news` in `_data/career.yml`. Use a quoted `YYYY-MM` value for `month` and a single Markdown paragraph for `text`. For Area Chair announcements, use the month you accepted the invitation and keep the conference year in the event name.
 
 Each invention has one entry, ordered by its Chinese publication date. Keep related US documents on the same record. The site displays only the Chinese publication date.
 
