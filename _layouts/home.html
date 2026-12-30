@@ -17,6 +17,19 @@ layout: scholar
     </div>
   </div>
 </section>
+{% if site.data.career.news.size > 0 %}
+<section class="home-section news" aria-labelledby="news">
+  <h2 id="news"><span aria-hidden="true">🔥</span> News</h2>
+  <ul role="list">
+    {% for item in site.data.career.news %}
+      <li>
+        <time datetime="{{ item.month }}">{{ item.month | append: '-01' | date: "%b %Y" }}</time>
+        {{ item.text | markdownify }}
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
 <section class="home-section" aria-labelledby="selected">
   <div class="section-head">
     <h2 id="selected">Selected research</h2>
@@ -36,12 +49,4 @@ layout: scholar
       </div>
     </article>
   {% endfor %}
-</section>
-<section class="home-section service" aria-labelledby="service">
-  <h2 id="service">Academic service</h2>
-  <dl>
-    {% for role in site.data.career.service %}
-      <dt>{{ role.title }}</dt><dd>{{ role.description }}</dd>
-    {% endfor %}
-  </dl>
 </section>

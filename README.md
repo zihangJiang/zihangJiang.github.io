@@ -8,7 +8,7 @@ Source for [zihangjiang.github.io](https://zihangjiang.github.io/). The website 
 | --- | --- |
 | Biography and selected projects | `_pages/about.md` |
 | Research papers, code and project links | `_data/research.yml` |
-| Academic service and courses | `_data/career.yml` |
+| Homepage news and courses | `_data/career.yml` |
 | Patent families | `_data/patents.yml` |
 | Profile photo, contact information and social links | `_config.yml` and `images/profile.png` |
 | Navigation | `_data/navigation.yml` |
@@ -17,6 +17,8 @@ Source for [zihangjiang.github.io](https://zihangjiang.github.io/). The website 
 Add papers in descending year order. Keep the same `id` when a preprint is published. Set `url` to the paper or DOI, with `code`, `project` and `role` when available. Author highlighting uses the spelling “Zihang Jiang”. Existing articles in `_publications/` retain their permanent addresses and link to the corresponding record through `work_id`.
 
 To feature a paper on the homepage, put its ID and a short summary under `featured` in `_pages/about.md`. Add a 360 × 212 SVG to `images/` with the same ID. The title and links come from the research list.
+
+Add the newest update first under `news` in `_data/career.yml`. Use a quoted `YYYY-MM` value for `month` and a single Markdown paragraph for `text`. Conference entries use the month of the meeting.
 
 Each invention has one entry, ordered by its Chinese publication date. Keep related US documents on the same record. The site displays only the Chinese publication date.
 

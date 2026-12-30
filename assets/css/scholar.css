@@ -81,8 +81,14 @@ main>h2 {margin-top:32px}
 .paper-links {flex-wrap:wrap;gap:5px 21px;margin-top:9px}
 .paper-links a {font-size:14px;gap:3px}
 .paper-links .icon {width:14px;height:14px}
-.service dl {margin-top:24px;display:grid;grid-template-columns:180px 1fr;gap:15px 20px;line-height:1.6}
-.service dt {font-weight:600}
+.news {padding-block:30px 34px}
+.news h2 span {font-size:.76em;vertical-align:.08em}
+.news ul {margin:18px 0 0;padding:0;list-style:none}
+.news li {display:grid;grid-template-columns:5rem minmax(0,1fr);gap:1.5rem;align-items:baseline;line-height:1.55}
+.news li+li {margin-top:10px}
+.news time {font-size:14px;font-weight:600;color:var(--sub);font-variant-numeric:tabular-nums;white-space:nowrap}
+.news a,.news strong {font-weight:600}
+.news a {white-space:nowrap}
 .bottom {margin:56px auto 0;border-top:1px solid var(--line);padding:25px 0 38px;gap:8px 22px;flex-wrap:wrap;color:var(--sub);font-size:14px}
 .bottom a:last-child {margin-left:auto}
 .page-head {padding:52px 0 30px;flex-wrap:wrap}
@@ -158,8 +164,10 @@ pre {overflow:auto;background:var(--wash);padding:18px;font-size:14px;border-rad
   .feature {grid-template-columns:1fr;gap:16px;padding:22px 0 28px}
   .art {width:100%}
   .art img {height:auto}
-  .service dl {display:block;margin-top:8px}
-  .service dt {margin-top:14px}
+  .news {padding-block:24px}
+  .news ul {margin-top:15px}
+  .news li {grid-template-columns:4.25rem minmax(0,1fr);gap:.75rem;font-size:15px}
+  .news time {font-size:13px}
   .bottom {margin:30px auto 0;font-size:13px;gap:6px 12px}
   .bottom span {width:100%}
   .page-head {padding:32px 0 24px}
