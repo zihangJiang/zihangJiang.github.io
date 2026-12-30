@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 212">
+ <title>Matching normal and abnormal text features to image regions locates a damaged part</title>
+ <defs>
+  <linearGradient id="bg" x2="1" y2=".85"><stop stop-color="#e6f1ff"/><stop offset="1" stop-color="#afcde7"/></linearGradient>
+  <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0H16" fill="none" stroke="#6d94b6" opacity=".32"/></pattern>
+  <g id="part" stroke="#274e79" stroke-width="2.3" stroke-linejoin="round">
+   <path d="M-16 0l8-14H8l8 14-8 14H-8Z" fill="#83b6d6"/>
+   <circle r="6" fill="#f3faff"/>
+  </g>
+ </defs>
+ <path fill="url(#bg)" d="M0 0h360v212H0z"/><path fill="url(#grid)" d="M0 0h360v212H0z"/>
+ <g stroke="#274e79" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="26" y="34" width="144" height="144" rx="12" fill="#f3faff"/>
+  <path d="M74 34v144m48-144v144M26 82h144M26 130h144" stroke-width="1.6" opacity=".42"/>
+  <g stroke="none">
+   <use href="#part" x="50" y="58"/><use href="#part" x="98" y="58"/><use href="#part" x="146" y="58"/>
+   <use href="#part" x="50" y="106"/><use href="#part" x="98" y="106"/>
+   <use href="#part" x="50" y="154"/><use href="#part" x="98" y="154"/><use href="#part" x="146" y="154"/>
+  </g>
+  <rect x="122" y="82" width="48" height="48" rx="6" fill="#ffebbc" stroke="#bc5732" stroke-width="3"/>
+  <path d="M146 92h8l8 14-8 14h-16l-8-14 8-14 5 8a7 7 0 1 0 7 0Z" fill="#f68b4e" stroke="#9a492d" stroke-width="2.3"/>
+  <path d="M170 58h51" fill="none" stroke-dasharray="4 5"/>
+  <path d="M170 106h12q13 0 13 13v22q0 13 13 13h13" fill="none" stroke="#a74c31" stroke-dasharray="4 5"/>
+  <g fill="#f8fcff">
+   <rect x="221" y="31" width="112" height="54" rx="10"/>
+   <rect x="221" y="127" width="112" height="54" rx="10"/>
+  </g>
+  <circle cx="248" cy="58" r="15" fill="#8bd8c1"/>
+  <path d="m241 58 5 5 9-11" fill="none" stroke-width="3.3"/>
+  <path d="m248 137 17 30h-34Z" fill="#ffca6b"/>
+  <path d="M248 148v7m0 6v.1" stroke-width="3.5"/>
+  <path d="M276 52h42m-42 12h29m-29 84h42m-42 12h29" stroke-width="4.5"/>
+ </g>
+</svg>

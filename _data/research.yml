@@ -2,6 +2,16 @@
 # Use the published title and author order. Asterisks indicate equal contribution.
 # Optional fields are role, code, and project. Link the paper itself in url.
 
+- id: ui-mate
+  title: "UI-Mate: Advancing Open-Weight Foundation GUI Agents with In-Context Demonstrations"
+  year: 2026
+  venue: "Technical report"
+  authors: "Tencent Hy Frontier Team (including Zihang Jiang)"
+  role: "Project co-lead"
+  url: https://arxiv.org/abs/2608.15930
+  code: https://github.com/Tencent/UI-Mate
+  project: https://ui-mate.github.io/
+
 - id: 0-clip
   title: "0-CLIP: Training-free Anomaly Detection Hidden in CLIP's Projection"
   year: 2026
@@ -27,16 +37,6 @@
   role: "Co-corresponding author"
   url: https://papers.miccai.org/miccai-2026/paper/0550_paper.pdf
   code: https://github.com/laihaoran/Med3D-R1
-
-- id: ui-mate
-  title: "UI-Mate: Advancing Open-Weight Foundation GUI Agents with In-Context Demonstrations"
-  year: 2026
-  venue: "Technical report"
-  authors: "Tencent Hy Frontier Team (including Zihang Jiang)"
-  role: "Project co-lead"
-  url: https://arxiv.org/abs/2608.15930
-  code: https://github.com/Tencent/UI-Mate
-  project: https://ui-mate.github.io/
 
 - id: asap
   title: "ASAP: Advancing Medical Volumetric Representation Learning with Anatomy-aware Semantically-adaptive Pre-training"
