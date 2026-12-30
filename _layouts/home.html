@@ -1,0 +1,47 @@
+---
+layout: scholar
+---
+<section class="intro" aria-labelledby="name">
+  <div class="identity">
+    <h1 id="name">{{ site.name }} <span lang="zh-Hans">蒋子航</span></h1>
+    <p class="affiliation">{{ site.author.role }} <span aria-hidden="true">·</span> {{ site.author.employer }}, {{ site.author.location }}</p>
+  </div>
+  <img class="portrait" src="{{ '/images/' | append: site.author.avatar | relative_url }}" width="800" height="800" alt="Zihang Jiang" fetchpriority="high">
+  <div class="bio">
+    {{ content }}
+    <div class="contact">
+      <a href="mailto:{{ site.author.email }}">{% include glyph.html name="mail" %}Email</a>
+      <a href="{{ site.author.googlescholar | escape }}">{% include glyph.html name="scholar" %}Google Scholar</a>
+      <a href="https://github.com/{{ site.author.github }}">{% include glyph.html name="github" %}GitHub</a>
+      <a href="{{ site.author.orcid }}">{% include glyph.html name="orcid" %}ORCID</a>
+    </div>
+  </div>
+</section>
+<section class="home-section" aria-labelledby="selected">
+  <div class="section-head">
+    <h2 id="selected">Selected research</h2>
+    <a class="more" href="{{ '/publications/' | relative_url }}">All publications {% include glyph.html name="arrow" %}</a>
+  </div>
+  {% for feature in page.featured %}
+    {% assign work = site.data.research | where: 'id', feature.id | first %}
+    <article class="feature">
+      <a class="art" href="{{ work.url | escape }}" aria-label="Read {{ work.title | escape }}" tabindex="-1">
+        <img src="{{ '/images/' | append: work.id | append: '.svg' | relative_url }}" alt="" width="360" height="212">
+      </a>
+      <div>
+        <div class="byline">{{ work.venue }} <span>·</span> {{ work.year }}{% if work.role %} <span>·</span> {{ work.role }}{% endif %}</div>
+        <h3><a href="{{ work.url | escape }}">{{ work.title | escape }}</a></h3>
+        <p>{{ feature.summary | escape }}</p>
+        {% include paper-links.html work=work %}
+      </div>
+    </article>
+  {% endfor %}
+</section>
+<section class="home-section service" aria-labelledby="service">
+  <h2 id="service">Academic service</h2>
+  <dl>
+    {% for role in site.data.career.service %}
+      <dt>{{ role.title }}</dt><dd>{{ role.description }}</dd>
+    {% endfor %}
+  </dl>
+</section>

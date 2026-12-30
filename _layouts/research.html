@@ -1,0 +1,39 @@
+---
+layout: scholar
+---
+<header class="page-head">
+  <h1>Publications</h1>
+  <a class="more" href="{{ site.author.googlescholar | escape }}">Google Scholar {% include glyph.html name="external" %}</a>
+</header>
+{% assign years = site.data.research | group_by: 'year' %}
+<div class="filters" hidden>
+  <label class="search">{% include glyph.html name="search" %}
+    <input type="search" aria-label="Search by title, author or venue" placeholder="Search by title, author or venue" autocomplete="off">
+  </label>
+  <select aria-label="Publication year">
+    <option value="">All years</option>
+    {% for group in years %}<option>{{ group.name }}</option>{% endfor %}
+  </select>
+  <button type="button" class="clear">Reset</button>
+</div>
+<div class="list-note">
+  <span role="status" id="count">{{ site.data.research.size }} publications</span>
+  <span>* Equal contribution</span>
+</div>
+{% for group in years %}
+  <section class="entries year" data-year="{{ group.name }}">
+    <h2>{{ group.name }}</h2>
+    <div>
+    {% for work in group.items %}
+      {% assign archive = site.publications | where: 'work_id', work.id | first %}
+      <article id="{{ work.id }}" class="paper">
+        <div class="byline">{{ work.venue | escape }}{% if work.role %} <span>·</span> {{ work.role | escape }}{% endif %}</div>
+        <h3><a href="{{ work.url | escape }}">{{ work.title | escape }}</a></h3>
+        <p class="authors">{{ work.authors | escape | replace: 'Zihang Jiang', '<strong>Zihang Jiang</strong>' }}</p>
+        {% include paper-links.html work=work archive=archive.url %}
+      </article>
+    {% endfor %}
+    </div>
+  </section>
+{% endfor %}
+<p class="no-results" hidden>No matching publications. Try a shorter search or select a different year.</p>

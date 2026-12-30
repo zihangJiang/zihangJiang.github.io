@@ -9,9 +9,9 @@
 locale                   : "en-US"
 title                    : "Zihang Jiang"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "personal description"
-url                      : https://zihangJiang.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+name                     : &name "Zihang Jiang"
+description              : &description "Zihang Jiang is a Senior Research Scientist at Tencent in Singapore. His research focuses on computer-use agents, medical imaging and computer vision."
+url                      : https://zihangjiang.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "zihangJiang/zihangJiang.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
@@ -73,7 +73,7 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               :  false # false (default), "google", "google-universal", "custom"
   google:
     tracking_id          :
 
@@ -82,12 +82,13 @@ analytics:
 author:
   name             : "Zihang Jiang"
   avatar           : "profile.png"
-  bio              : "Research associate @ USTC Suzhou, BME"
-  location         : "China"
-  employer         :
+  role             : "Senior Research Scientist"
+  bio              : "Senior Research Scientist at Tencent"
+  location         : "Singapore"
+  employer         : "Tencent"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=Wo8tMSMAAAAJ&hl=en"
-  email            : "jzh0103 at ustc.edu.cn"
+  email            : "jzh0103@ustc.edu.cn"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -103,7 +104,7 @@ author:
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         :
-  orcid            : "http://orcid.org/0000-0002-8096-842X"
+  orcid            : "https://orcid.org/0000-0002-8096-842X"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
@@ -121,7 +122,6 @@ author:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -135,6 +135,32 @@ exclude:
   - Gruntfile.js
   - LICENSE
   - README
+  - README.md
+  - CHANGELOG.md
+  - CONTRIBUTING.md
+  - Gemfile.lock
+  - package-lock.json
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - _posts/2021-12-03-blog-post-1.md
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/talks.html
+  - _pages/terms.md
+  - _pages/year-archive.html
+  - assets/css/main.scss
   - Rakefile
   - assets/js/_main.js
   - assets/js/plugins
@@ -223,7 +249,7 @@ defaults:
       path: ""
       type: publications
     values:
-      layout: single
+      layout: paper
       author_profile: true
       share: true
       comments: true
@@ -255,23 +281,18 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Asia/Singapore # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
   - jekyll-redirect-from
 # mimic GitHub Pages with --safe
 whitelist:
-  - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
   - jemoji
+  - jekyll-redirect-from
 
 
 # Archives

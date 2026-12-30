@@ -1,2 +1,13 @@
 _site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/bundle/
+.DS_Store
 
+# Résumés are private, including local exports.
+/files/*[Cc][Vv]*.pdf
+/files/*[Rr]esume*.pdf
+/files/*简历*.pdf
+/files/*.zip

@@ -1,0 +1,22 @@
+---
+layout: scholar
+permalink: /patents/
+title: Patents
+description: Patent applications and grants for medical imaging, computer vision, model compression and language models.
+---
+<header class="page-head"><h1>Patents</h1><span>{{ site.data.patents.size }} inventions</span></header>
+<p class="lede">Each invention is listed once, by the publication date of its Chinese application. Related US filings appear alongside it.</p>
+{% for patent in site.data.patents %}
+<article class="entries record" id="{{ patent.number }}">
+  <time datetime="{{ patent.date }}">{{ patent.date | date: "%b %d, %Y" }}</time>
+  <div>
+    <h2 class="item-heading">{{ patent.title | escape }}</h2>
+    <p lang="zh-Hans">{{ patent.title_zh | escape }}</p>
+    <p class="authors" lang="zh-Hans">{{ patent.inventors | escape | replace: '蒋子航', '<strong>蒋子航</strong>' }}</p>
+    <div class="paper-links">
+      <a href="https://patents.google.com/patent/{{ patent.number }}/zh">CN application · {{ patent.number }} {% include glyph.html name="external" %}</a>
+      {% if patent.us_number %}<a href="https://patents.google.com/patent/{{ patent.us_number }}/en">{{ patent.us_kind }} · {{ patent.us_number }} {% include glyph.html name="external" %}</a>{% endif %}
+    </div>
+  </div>
+</article>
+{% endfor %}

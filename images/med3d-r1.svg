@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 212">
+ <defs>
+  <linearGradient id="sky" x2="1" y2=".75"><stop stop-color="#e1edff"/><stop offset="1" stop-color="#b3cde3"/></linearGradient>
+  <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0H16" fill="none" stroke="#6d94b6" stroke-width=".85" opacity=".35"/></pattern>
+  <g id="slice" transform="matrix(.91 .21 -.44 .69 0 0)" stroke="#274e79" stroke-width="2.8">
+   <rect width="155" height="135" rx="13" fill="#eef8ff"/>
+   <ellipse cx="77" cy="68" rx="61" ry="51" fill="#81b1cd"/>
+   <ellipse cx="77" cy="68" rx="55" ry="45" fill="#bdd9e9" stroke-width="1.5"/>
+   <path d="M67 35C50 26 28 48 29 72S49 99 61 93Q71 89 64 77T69 53Q74 40 67 35ZM88 36C105 27 126 48 126 71S103 99 93 92Q85 86 92 76T86 52Q81 40 88 36Z" fill="#396697"/>
+   <circle cx="78" cy="101" r="7" fill="#f0f9fe"/>
+   <path d="M76 55v15m0-4-23 14m23-14 29 14" stroke-width="2" fill="none"/>
+  </g>
+ </defs>
+ <path fill="url(#sky)" d="M0 0h360v212H0z"/><path fill="url(#grid)" d="M0 0h360v212H0z"/>
+ <g transform="translate(119 14)">
+  <use href="#slice" y="54" opacity=".65"/><use href="#slice" y="36" opacity=".8"/><use href="#slice" y="18"/><use href="#slice"/>
+ </g>
+ <g fill="none" stroke="#274e79" stroke-width="2.5" stroke-linecap="round">
+  <path d="M60 69V47h23M40 147v21h23m177 21h21v-22"/>
+  <path d="M190 81l36-35h45" stroke-dasharray="4 5"/>
+  <rect x="247" y="31" width="82" height="58" rx="8" fill="#f9fbff"/>
+  <path d="M258 48h37m-37 11h58m-58 11h42" stroke-width="4"/>
+  <circle cx="186" cy="82" r="9" fill="#ffd887"/>
+ </g>
+</svg>

@@ -1,0 +1,6 @@
+<div class="paper-links">
+  {% if include.work.url %}<a href="{{ include.work.url | escape }}">Paper {% include glyph.html name="external" %}</a>{% endif %}
+  {% if include.work.project %}<a href="{{ include.work.project | escape }}">Project {% include glyph.html name="external" %}</a>{% endif %}
+  {% if include.work.code %}<a href="{{ include.work.code | escape }}">Code {% include glyph.html name="external" %}</a>{% endif %}
+  {% if include.archive %}<a href="{{ include.archive | relative_url }}">Details {% include glyph.html name="arrow" %}</a>{% endif %}
+</div>

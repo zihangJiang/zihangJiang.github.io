@@ -1,0 +1,350 @@
+# One entry per work, newest first. Keep IDs stable when a preprint is published.
+# Use the published title and author order. Asterisks indicate equal contribution.
+# Optional fields are role, code, and project. Link the paper itself in url.
+
+- id: 0-clip
+  title: "0-CLIP: Training-free Anomaly Detection Hidden in CLIP's Projection"
+  year: 2026
+  venue: "ICLR 2027 · Accepted"
+  authors: "Chenxu Wu*, Zihao Wan*, Wenxin Ma, Xu Zhang, Yupei Li, Fenghe Tang, Fengyuan Liu, Zihang Jiang, S. Kevin Zhou"
+  role: "Co-corresponding author"
+  url: https://arxiv.org/abs/2612.43603
+
+- id: u-bench
+  title: "U-Bench: A Comprehensive Understanding of U-Net through 100-Variant Benchmarking"
+  year: 2026
+  venue: "NeurIPS"
+  authors: "Fenghe Tang, Chengqi Dong, Wenxin Ma, Zikang Xu, Heqin Zhu, Zihang Jiang, Rongsheng Wang, Yuhao Wang, Chenxu Wu, Yingtai Li, Shaohua Kevin Zhou"
+  url: https://arxiv.org/abs/2510.07041
+  code: https://github.com/FengheTan9/U-Bench
+  project: https://fenghetan9.github.io/ubench
+
+- id: med3d-r1
+  title: "Med3D-R1: Mitigating Narrative Bias and Enhancing Reasoning Consistency in 3D Medical Vision-Language Models"
+  year: 2026
+  venue: "MICCAI"
+  authors: "Haoran Lai, Zihang Jiang, Kun Zhang, Qingsong Yao, Rongsheng Wang, Zhiyang He, Xiaodong Tao, Wei Wei, Shaohua Kevin Zhou"
+  role: "Co-corresponding author"
+  url: https://papers.miccai.org/miccai-2026/paper/0550_paper.pdf
+  code: https://github.com/laihaoran/Med3D-R1
+
+- id: ui-mate
+  title: "UI-Mate: Advancing Open-Weight Foundation GUI Agents with In-Context Demonstrations"
+  year: 2026
+  venue: "Technical report"
+  authors: "Tencent Hy Frontier Team (including Zihang Jiang)"
+  role: "Project co-lead"
+  url: https://arxiv.org/abs/2608.15930
+  code: https://github.com/Tencent/UI-Mate
+  project: https://ui-mate.github.io/
+
+- id: asap
+  title: "ASAP: Advancing Medical Volumetric Representation Learning with Anatomy-aware Semantically-adaptive Pre-training"
+  year: 2026
+  venue: "arXiv"
+  authors: "Rongsheng Wang, Fenghe Tang, Zihang Jiang, Yingtai Li, Xu Zhang, Haoran Lai, Wenxin Ma, Wei Wei, Zhiyang He, Xiaodong Tao, Rui Yan, Qingsong Yao, Shaohua Kevin Zhou"
+  url: https://arxiv.org/abs/2606.00602
+  code: https://github.com/ToniChopp/ASAP
+
+- id: medgmae
+  title: "MedGMAE: Gaussian Masked Autoencoders for Medical Volumetric Representation Learning"
+  year: 2026
+  venue: "ICLR"
+  authors: "Xueming Fu*, Fenghe Tang*, Rongsheng Wang, Yingtai Li, Lixia Han, Jian Lu, Zihang Jiang, S. Kevin Zhou"
+  role: "Co-corresponding author"
+  url: https://proceedings.iclr.cc/paper_files/paper/2026/file/d763b4a2dde0ae7b77498516ce9f439e-Paper-Conference.pdf
+  code: https://github.com/windrise/MedGMAE
+
+- id: medatlas
+  title: "MedAtlas: Evaluating LLMs for Multi-Round, Multi-Task Medical Reasoning Across Diverse Imaging Modalities and Clinical Text"
+  year: 2026
+  venue: "AAAI"
+  authors: "Ronghao Xu*, Zhen Huang*, Yangbo Wei, Xiaoqian Zhou, Zikang Xu, Ting Liu, Zihang Jiang, S. Kevin Zhou"
+  role: "Co-corresponding author"
+  url: https://doi.org/10.1609/aaai.v40i44.41142
+  code: https://github.com/ronghao233/MedAtlas
+
+- id: equivariant-sampling
+  title: "Equivariant Sampling for Improving Diffusion Model-based Image Restoration"
+  year: 2026
+  venue: "WACV"
+  authors: "Chenxu Wu, Qingpeng Kong, Peiang Zhao, Wendi Yang, Wenxin Ma, Fenghe Tang, Zihang Jiang, S. Kevin Zhou"
+  role: "Co-corresponding author"
+  url: https://openaccess.thecvf.com/content/WACV2026/papers/Wu_Equivariant_Sampling_for_Improving_Diffusion_Model-based_Image_Restoration_WACV_2026_paper.pdf
+  code: https://github.com/FouierL/EquS
+
+- id: wsisum
+  title: "WSISum: WSI summarization via dual-level semantic reconstruction"
+  year: 2026
+  venue: "MedIA"
+  authors: "Baizhi Wang, Kun Zhang, Yuhao Wang, Yunjie Gu, Haijing Luan, Ying Zhou, Taiyuan Hu, Rundong Wang, Zhidong Yang, Zihang Jiang, Rui Yan, S. Kevin Zhou"
+  url: https://doi.org/10.1016/j.media.2026.103970
+
+- id: hi-end-mae
+  title: "Hi-End-MAE: Hierarchical encoder-driven masked autoencoders are stronger vision learners for medical image segmentation"
+  year: 2026
+  venue: "MedIA"
+  authors: "Fenghe Tang, Qingsong Yao, Wenxin Ma, Chenxu Wu, Zihang Jiang, S. Kevin Zhou"
+  role: "Co-corresponding author"
+  url: https://doi.org/10.1016/j.media.2025.103770
+  code: https://github.com/FengheTan9/Hi-End-MAE
+
+- id: bridged-alignment
+  title: "Bridged Semantic Alignment for Zero-Shot 3D Medical Image Diagnosis"
+  year: 2026
+  venue: "IEEE JBHI"
+  authors: "Haoran Lai, Zihang Jiang, Qingsong Yao, Rongsheng Wang, Zhiyang He, Xiaodong Tao, Weifu Lv, Wei Wei, Shaohua Kevin Zhou"
+  role: "Co-corresponding author"
+  url: https://doi.org/10.1109/JBHI.2025.3629096
+  code: https://github.com/laihaoran/BrgSA
+
+- id: pamt
+  title: "Pathway-Aware Multimodal Transformer (PAMT): Integrating Pathological Image and Gene Expression for Interpretable Cancer Survival Analysis"
+  year: 2026
+  venue: "IEEE TPAMI"
+  authors: "Rui Yan, Xueyuan Zhang, Zihang Jiang, Baizhi Wang, Xiuwu Bian, Fei Ren, S. Kevin Zhou"
+  url: https://doi.org/10.1109/TPAMI.2025.3611531
+
+- id: kantrust
+  title: "KANTrust: A Multi-Omics Framework for Uncertainty-Aware Disease Subtyping"
+  year: 2025
+  venue: "IEEE BIBM"
+  authors: "Chunjiang Wang, Rui Yan, Kun Zhang, Zihang Jiang, Zhiyang He, Xiaodong Tao, S. Kevin Zhou"
+  url: https://doi.org/10.1109/BIBM66473.2025.11357201
+
+- id: macd
+  title: "MACD: Multi-Agent Clinical Diagnosis with Self-Learned Knowledge for LLM"
+  year: 2025
+  venue: "arXiv"
+  authors: "Wenliang Li*, Rui Yan*, Xu Zhang*, Li Chen, Hongji Zhu, Jing Zhao, Junjun Li, Mengru Li, Wei Cao, Zihang Jiang, Wei Wei, Kun Zhang, Shaohua Kevin Zhou"
+  url: https://arxiv.org/abs/2509.20067
+
+- id: fundusadapter
+  title: "FundusAdapter: Few-shot adaptation of fundus image foundation model for fundus image diagnosis"
+  year: 2025
+  venue: "MIDL · Short Paper"
+  authors: "Yifan Chang, Zihang Jiang, Kun Zhang, S. Kevin Zhou"
+  url: https://openreview.net/forum?id=enWkUsJyjf
+
+- id: cmr-survey
+  title: "Composed Multi-modal Retrieval: A Survey of Approaches and Applications"
+  year: 2025
+  venue: "arXiv"
+  authors: "Kun Zhang*, Jingyu Li*, Zhe Li*, Jingjing Zhang*, Fan Li, Yandong Liu, Rui Yan, Zihang Jiang, Nan Chen, Lei Zhang, Yongdong Zhang, Zhendong Mao, S. Kevin Zhou"
+  url: https://arxiv.org/abs/2503.01334
+
+- id: aa-clip
+  title: "AA-CLIP: Enhancing Zero-Shot Anomaly Detection via Anomaly-Aware CLIP"
+  year: 2025
+  venue: "CVPR"
+  authors: "Wenxin Ma, Xu Zhang, Qingsong Yao, Fenghe Tang, Chenxu Wu, Yingtai Li, Rui Yan, Zihang Jiang, S. Kevin Zhou"
+  role: "Co-corresponding author"
+  url: https://openaccess.thecvf.com/content/CVPR2025/papers/Ma_AA-CLIP_Enhancing_Zero-Shot_Anomaly_Detection_via_Anomaly-Aware_CLIP_CVPR_2025_paper.pdf
+  code: https://github.com/Mwxinnn/AA-CLIP
+
+- id: icp
+  title: "ICP: Immediate Compensation Pruning for Mid-to-high Sparsity"
+  year: 2025
+  venue: "CVPR · Highlight"
+  authors: "Xin Luo, Xueming Fu, Zihang Jiang, S. Kevin Zhou"
+  role: "Co-corresponding author"
+  url: https://openaccess.thecvf.com/content/CVPR2025/papers/Luo_ICP_Immediate_Compensation_Pruning_for_Mid-to-high_Sparsity_CVPR_2025_paper.pdf
+
+- id: llm4seg
+  title: "Pre-Trained LLM is a Semantic-Aware and Generalizable Segmentation Booster"
+  year: 2025
+  venue: "MICCAI"
+  authors: "Fenghe Tang*, Wenxin Ma*, Zhiyang He, Xiaodong Tao, Zihang Jiang, S. Kevin Zhou"
+  role: "Co-corresponding author"
+  url: https://papers.miccai.org/miccai-2025/0717-Paper0627.html
+  code: https://github.com/FengheTan9/LLM4Seg
+
+- id: simcrop
+  title: "SimCroP: Radiograph Representation Learning with Similarity-Driven Cross-Granularity Pre-training"
+  year: 2025
+  venue: "MICCAI"
+  authors: "Rongsheng Wang*, Fenghe Tang*, Qingsong Yao, Rui Yan, Xu Zhang, Zhen Huang, Haoran Lai, Zhiyang He, Xiaodong Tao, Zihang Jiang, S. Kevin Zhou"
+  role: "Co-corresponding author"
+  url: https://papers.miccai.org/miccai-2025/paper/0629_paper.pdf
+  code: https://github.com/ToniChopp/SimCroP
+
+- id: dyna3dgr
+  title: "Dyna3DGR: 4D Cardiac Motion Tracking with Dynamic 3D Gaussian Representation"
+  year: 2025
+  venue: "MICCAI"
+  authors: "Xueming Fu, Pei Wu, Yingtai Li, Xin Luo, Zihang Jiang, Junhao Mei, Jian Lu, Gao-Jun Teng, S. Kevin Zhou"
+  url: https://papers.miccai.org/miccai-2025/0266-Paper2303.html
+  code: https://github.com/windrise/Dyna3DGR
+
+- id: ecamp
+  title: "ECAMP: Entity-centered Context-aware Medical Vision Language Pre-training"
+  year: 2025
+  venue: "MedIA"
+  authors: "Rongsheng Wang*, Qingsong Yao*, Zihang Jiang, Haoran Lai, Zhiyang He, Xiaodong Tao, S. Kevin Zhou"
+  role: "Co-corresponding author"
+  url: https://doi.org/10.1016/j.media.2025.103690
+  code: https://github.com/ToniChopp/ECAMP
+
+- id: mambamim
+  title: "MambaMIM: Pre-training Mamba with state space token interpolation and its application to medical image segmentation"
+  year: 2025
+  venue: "MedIA"
+  authors: "Fenghe Tang, Bingkun Nian, Yingtai Li, Zihang Jiang, Jie Yang, Wei Liu, S. Kevin Zhou"
+  url: https://doi.org/10.1016/j.media.2025.103606
+  code: https://github.com/FengheTan9/MambaMIM
+
+- id: di-fusion
+  title: "Self-Supervised Diffusion MRI Denoising via Iterative and Stable Refinement"
+  year: 2025
+  venue: "ICLR"
+  authors: "Chenxu Wu, Qingpeng Kong, Zihang Jiang, S. Kevin Zhou"
+  role: "Co-corresponding author"
+  url: https://openreview.net/forum?id=wxPnuFp8fZ
+  code: https://github.com/FouierL/Di-Fusion
+
+- id: unias
+  title: "Towards Accurate Unified Anomaly Segmentation"
+  year: 2025
+  venue: "WACV · Oral"
+  authors: "Wenxin Ma, Qingsong Yao, Xiang Zhang, Zhelong Huang, Zihang Jiang, S. Kevin Zhou"
+  role: "Co-corresponding author"
+  url: https://arxiv.org/abs/2501.12295
+  code: https://github.com/Mwxinnn/UniAS
+
+- id: postometro
+  title: "PostoMETRO: Pose Token Enhanced Mesh Transformer for Robust 3D Human Mesh Recovery"
+  year: 2025
+  venue: "WACV"
+  authors: "Wendi Yang*, Zihang Jiang*, Shang Zhao, S. Kevin Zhou"
+  role: "Co-first author"
+  url: https://openaccess.thecvf.com/content/WACV2025/papers/Yang_PostoMETRO_Pose_Token_Enhanced_Mesh_Transformer_for_Robust_3D_Human_WACV_2025_paper.pdf
+  code: https://github.com/PostoMETRO/PostoMETRO-Paper
+
+- id: carzero
+  title: "CARZero: Cross-Attention Alignment for Radiology Zero-Shot Classification"
+  year: 2024
+  venue: "CVPR"
+  authors: "Haoran Lai*, Qingsong Yao*, Zihang Jiang, Rongsheng Wang, Zhiyang He, Xiaodong Tao, S. Kevin Zhou"
+  role: "Co-corresponding author"
+  url: https://openaccess.thecvf.com/content/CVPR2024/papers/Lai_CARZero_Cross-Attention_Alignment_for_Radiology_Zero-Shot_Classification_CVPR_2024_paper.pdf
+  code: https://github.com/laihaoran/CARZero
+
+- id: agilegan3d
+  title: "AgileGAN3D: Few-Shot 3D Portrait Stylization by Augmented Transfer Learning"
+  year: 2024
+  venue: "CVPR Workshop"
+  authors: "Guoxian Song, Hongyi Xu, Jing Liu, Tiancheng Zhi, Yichun Shi, Jianfeng Zhang, Zihang Jiang, Jiashi Feng, Shen Sang, Linjie Luo"
+  url: https://arxiv.org/abs/2303.14297
+
+- id: tm2d
+  title: "TM2D: Bimodality Driven 3D Dance Generation via Music-Text Integration"
+  year: 2023
+  venue: "ICCV"
+  authors: "Kehong Gong, Dongze Lian, Heng Chang, Chuan Guo, Zihang Jiang, Xinxin Zuo, Michael Bi Mi, Xinchao Wang"
+  url: https://arxiv.org/abs/2304.02419
+  project: https://garfield-kh.github.io/TM2D/
+
+- id: omniavatar
+  title: "OmniAvatar: Geometry-Guided Controllable 3D Head Synthesis"
+  year: 2023
+  venue: "CVPR"
+  authors: "Hongyi Xu, Guoxian Song, Zihang Jiang, Jianfeng Zhang, Yichun Shi, Jing Liu, Wanchun Ma, Jiashi Feng, Linjie Luo"
+  url: https://arxiv.org/abs/2303.15539
+  project: https://hongyixu37.github.io/omniavatar/
+
+- id: avatargen
+  title: "AvatarGen: A 3D Generative Model for Animatable Human Avatars"
+  year: 2022
+  venue: "ECCV Workshop"
+  authors: "Jianfeng Zhang*, Zihang Jiang*, Dingdong Yang, Hongyi Xu, Yichun Shi, Guoxian Song, Zhongcong Xu, Xinchao Wang, Jiashi Feng"
+  role: "Co-first author"
+  url: https://arxiv.org/pdf/2208.00561.pdf
+  code: https://github.com/jfzhang95/AvatarGen
+
+- id: cwd
+  title: "Mimicking the Oracle: An Initial Phase Decorrelation Approach for Class Incremental Learning"
+  year: 2022
+  venue: "CVPR"
+  authors: "Yujun Shi, Kuangqi Zhou, Jian Liang, Zihang Jiang, Jiashi Feng, Philip H. S. Torr, Song Bai, Vincent Y. F. Tan"
+  url: https://openaccess.thecvf.com/content/CVPR2022/papers/Shi_Mimicking_the_Oracle_An_Initial_Phase_Decorrelation_Approach_for_Class_CVPR_2022_paper.pdf
+  code: https://github.com/Yujun-Shi/CwD
+
+- id: vision-permutator
+  title: "Vision Permutator: A Permutable MLP-like Architecture for Visual Recognition"
+  year: 2022
+  venue: "IEEE TPAMI"
+  authors: "Qibin Hou, Zihang Jiang, Li Yuan, Ming-Ming Cheng, Shuicheng Yan, Jiashi Feng"
+  url: https://arxiv.org/pdf/2106.12368.pdf
+  code: https://github.com/houqb/VisionPermutator
+
+- id: volo
+  title: "VOLO: Vision Outlooker for Visual Recognition"
+  year: 2022
+  venue: "IEEE TPAMI"
+  authors: "Li Yuan*, Qibin Hou*, Zihang Jiang*, Jiashi Feng, Shuicheng Yan"
+  role: "Co-first author"
+  url: https://arxiv.org/pdf/2106.13112.pdf
+  code: https://github.com/sail-sg/volo
+
+- id: token-labeling
+  title: "All Tokens Matter: Token Labeling for Training Better Vision Transformers"
+  year: 2021
+  venue: "NeurIPS"
+  authors: "Zihang Jiang, Qibin Hou, Li Yuan, Daquan Zhou, Yujun Shi, Xiaojie Jin, Anran Wang, Jiashi Feng"
+  url: https://papers.nips.cc/paper_files/paper/2021/file/9a49a25d845a483fae4be7e341368e36-Paper.pdf
+  code: https://github.com/zihangJiang/TokenLabeling
+
+- id: t2t-vit
+  title: "Tokens-to-Token ViT: Training Vision Transformers from Scratch on ImageNet"
+  year: 2021
+  venue: "ICCV"
+  authors: "Li Yuan, Yunpeng Chen, Tao Wang, Weihao Yu, Yujun Shi, Zihang Jiang, Francis E. H. Tay, Jiashi Feng, Shuicheng Yan"
+  url: https://arxiv.org/pdf/2101.11986.pdf
+  code: https://github.com/yitu-opensource/T2T-ViT
+
+- id: lv-bert
+  title: "LV-BERT: Exploiting Layer Variety for BERT"
+  year: 2021
+  venue: "Findings of ACL-IJCNLP"
+  authors: "Weihao Yu, Zihang Jiang, Fei Chen, Qibin Hou, Jiashi Feng"
+  url: https://aclanthology.org/2021.findings-acl.2/
+  code: https://github.com/yuweihao/LV-BERT
+
+- id: 3d-face-reconstruction
+  title: "3D Face Reconstruction From a Single Image Assisted by 2D Face Images in the Wild"
+  year: 2021
+  venue: "IEEE TMM"
+  authors: "Xiaoguang Tu, Jian Zhao, Mei Xie, Zihang Jiang, Akshaya Balamurugan, Yao Luo, Yang Zhao, Lingxiao He, Zheng Ma, Jiashi Feng"
+  url: https://doi.org/10.1109/TMM.2020.2993962
+
+- id: deepvit
+  title: "DeepViT: Towards Deeper Vision Transformer"
+  year: 2021
+  venue: "arXiv"
+  authors: "Daquan Zhou, Bingyi Kang, Xiaojie Jin, Linjie Yang, Xiaochen Lian, Zihang Jiang, Qibin Hou, Jiashi Feng"
+  url: https://arxiv.org/pdf/2103.11886.pdf
+  code: https://github.com/zhoudaquan/dvit_repo
+
+- id: convbert
+  title: "ConvBERT: Improving BERT with Span-based Dynamic Convolution"
+  year: 2020
+  venue: "NeurIPS · Spotlight"
+  authors: "Zihang Jiang, Weihao Yu, Daquan Zhou, Yunpeng Chen, Jiashi Feng, Shuicheng Yan"
+  url: https://arxiv.org/pdf/2008.02496.pdf
+  code: https://github.com/yitu-opensource/ConvBert
+
+- id: reclor
+  title: "ReClor: A Reading Comprehension Dataset Requiring Logical Reasoning"
+  year: 2020
+  venue: "ICLR"
+  authors: "Weihao Yu*, Zihang Jiang*, Yanfei Dong, Jiashi Feng"
+  role: "Co-first author"
+  url: https://arxiv.org/pdf/2002.04326.pdf
+  code: https://github.com/yuweihao/reclor
+
+- id: disentangled-face
+  title: "Disentangled Representation Learning for 3D Face Shape"
+  year: 2019
+  venue: "CVPR"
+  authors: "Zihang Jiang, Qianyi Wu, Keyu Chen, Juyong Zhang"
+  url: https://openaccess.thecvf.com/content_CVPR_2019/papers/Jiang_Disentangled_Representation_Learning_for_3D_Face_Shape_CVPR_2019_paper.pdf

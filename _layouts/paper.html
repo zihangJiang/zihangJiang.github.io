@@ -1,0 +1,13 @@
+---
+layout: scholar
+---
+{% assign work = site.data.research | where: 'id', page.work_id | first %}
+<article class="detail">
+  <a class="more" href="{{ '/publications/' | relative_url }}#{{ page.work_id }}">← Publications</a>
+  <p class="byline">{{ work.venue | default: page.venue }} <span>·</span> {{ work.year }}</p>
+  <h1>{{ work.title | default: page.title | escape }}</h1>
+  <p class="authors">{{ work.authors | escape | replace: 'Zihang Jiang', '<strong>Zihang Jiang</strong>' }}</p>
+  {% include paper-links.html work=work %}
+  <h2>Abstract</h2>
+  {{ content }}
+</article>

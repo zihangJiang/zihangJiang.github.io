@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 212">
+ <defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fbefd9"/><stop offset="1" stop-color="#f4dbb3"/></linearGradient>
+  <clipPath id="land"><rect x="30" y="44" width="124" height="124" rx="6"/></clipPath>
+  <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#b28b5a" opacity=".42"/></pattern>
+ </defs>
+ <path fill="url(#bg)" d="M0 0h360v212H0z"/><path fill="url(#dots)" d="M0 0h360v212H0z"/>
+ <g clip-path="url(#land)">
+  <rect x="30" y="44" width="124" height="124" fill="#fff7e5"/>
+  <circle cx="112" cy="79" r="21" fill="#ee9552"/>
+  <path fill="#72978c" d="M18 121 73 75l82 68v32H18Z"/>
+  <path fill="#d37a4f" d="m80 139 71-52 24 15v84H80z"/>
+  <path fill="#23555a" d="m20 136 56-21 98 52-33 40L9 185Z"/>
+  <path fill="none" stroke="#f9e8cb" stroke-width="4" d="M61 42v130M92 42v130m31-130v130M27 75h131M27 106h131M27 137h131"/>
+ </g>
+ <g fill="none" stroke="#745038" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M167 105h24m-8-8 8 8-8 8m80-8h17m-8-8 8 8-8 8"/>
+  <path stroke-dasharray="3 5" d="M160 51l43 25m-43 83 43-25m52-65 35 21m-35 52 35-21"/>
+ </g>
+ <g stroke="#714830" stroke-width="2.2">
+  <rect x="201" y="78" width="24" height="24" rx="4" fill="#fffcf2"/>
+  <rect x="231" y="78" width="24" height="24" rx="4" fill="#ef9657"/>
+  <rect x="201" y="108" width="24" height="24" rx="4" fill="#67968f"/>
+  <rect x="231" y="108" width="24" height="24" rx="4" fill="#225258"/>
+  <rect x="291" y="86" width="38" height="38" rx="7" fill="#fabe6b"/>
+  <path d="M300 105h20m-10-10v20" stroke-linecap="round"/>
+ </g>
+</svg>

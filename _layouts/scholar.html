@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  {% capture heading %}{{ page.title }}{% unless page.url == '/' %} — {{ site.title }}{% endunless %}{% endcapture %}
+  {% if page.collection == 'publications' %}
+    {% assign record = site.data.research | where: 'id', page.work_id | first %}
+    {% capture summary %}{{ record.venue | escape }} {{ record.year }}. {{ record.authors | escape }}.{% endcapture %}
+  {% else %}
+    {% assign summary = page.description | default: site.description | escape %}
+  {% endif %}
+  <title>{{ heading | escape }}</title>
+  <meta name="description" content="{{ summary }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ heading | escape }}">
+  <meta property="og:description" content="{{ summary }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/images/' | append: site.author.avatar | absolute_url }}">
+  <link rel="icon" href="{{ '/images/zj.svg' | relative_url }}" type="image/svg+xml">
+  <script>try{const theme=localStorage.getItem("zj-theme");if(theme)document.documentElement.dataset.theme=theme}catch(e){}</script>
+  <link rel="stylesheet" href="{{ '/assets/css/scholar.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/scholar.js' | relative_url }}"></script>
+  {% if page.url == '/' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": {{ site.name | jsonify }},
+    "alternateName": "蒋子航",
+    "jobTitle": {{ site.author.role | jsonify }},
+    "worksFor": {"@type":"Organization","name":{{ site.author.employer | jsonify }}},
+    "url": {{ site.url | jsonify }},
+    "image": {{ '/images/' | append: site.author.avatar | absolute_url | jsonify }},
+    "sameAs": [{{ site.author.googlescholar | jsonify }}, {{ site.author.orcid | jsonify }}, "https://github.com/{{ site.author.github }}"]
+  }
+  </script>
+  {% endif %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="Zihang Jiang home"><img src="{{ '/images/zj.svg' | relative_url }}" width="36" height="36" alt="">Zihang Jiang</a>
+      <nav id="links" aria-label="Main">
+        {% for item in site.data.navigation.main %}
+          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif page.collection == 'publications' and item.url == '/publications/' %} aria-current="location"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+      <div class="tools">
+        <button class="icon-button theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+          {% include glyph.html name="moon" %}{% include glyph.html name="sun" %}
+        </button>
+        <button type="button" class="icon-button menu" aria-label="Navigation menu" aria-expanded="false" aria-controls="links" hidden>
+          {% include glyph.html name="menu" %}{% include glyph.html name="close" %}
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">{{ content }}</main>
+  <footer class="wrap bottom">
+    <span>© {{ site.time | date: "%Y" }} {{ site.name }}</span>
+    <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+    <a href="#main">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>

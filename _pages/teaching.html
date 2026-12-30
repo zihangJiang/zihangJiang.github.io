@@ -1,12 +1,22 @@
 ---
-layout: archive
-title: "Teaching"
+layout: scholar
+title: Teaching
 permalink: /teaching/
-author_profile: true
+description: Courses taught at the University of Science and Technology of China and the National University of Singapore.
 ---
-
-{% include base_path %}
-
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+<header class="page-head"><h1>Teaching</h1></header>
+{% assign campuses = site.data.career.teaching | group_by: 'institution' %}
+{% for campus in campuses %}
+<section class="entries teaching">
+  <h2>{{ campus.name }}</h2>
+  <div>
+    {% for course in campus.items %}
+    <article class="paper">
+      <div class="byline">{{ course.description }} <span>·</span> {{ course.date }}</div>
+      <h3>{{ course.title | escape }}</h3>
+      {% if course.summary %}<p>{{ course.summary }}</p>{% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
 {% endfor %}
