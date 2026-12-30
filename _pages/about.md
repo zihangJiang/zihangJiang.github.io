@@ -17,6 +17,6 @@ featured:
   - id: t2t-vit
     summary: "We progressively group nearby image patches into tokens, helping vision transformers learn local structure when trained from scratch on ImageNet."
 ---
-I build **computer-use agents** that learn from demonstrations. At Tencent, I co-led [UI-Mate](https://ui-mate.github.io/), a project exploring how agents can follow a user’s example to complete tasks across desktop applications.
+My research focuses on **Multi-modal Agent** systems. At Tencent, I evaluate the **Computer Use Agent** capabilities of foundation models and build the data flywheel and infrastructure to improve them.
 
-Before joining Tencent, I worked on medical imaging at the University of Science and Technology of China (USTC). I earned my Ph.D. at the National University of Singapore, advised by [Xinchao Wang](https://sites.google.com/site/sitexinchaowang/) and [Jiashi Feng](https://scholar.google.com/citations?user=Q8iay0gAAAAJ).
+Before joining Tencent, I worked on medical imaging at the University of Science and Technology of China. I earned my Ph.D. at the National University of Singapore, advised by [Xinchao Wang](https://sites.google.com/site/sitexinchaowang/) and [Jiashi Feng](https://scholar.google.com/citations?user=Q8iay0gAAAAJ).
